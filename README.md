@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Harsha Vardhan 👋
 
-<!--
-**HarshaVardhanLode/HarshaVardhanLode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student Developer | 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a student passionate about programming and technology. I enjoy learning new skills, exploring technologies, and building projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Currently learning and improving my development skills.
+- 💻 Interested in software and application development.
+- 🚀 Always exploring new technologies.
+
+### Skills
+
+- **Languages:** Python, C
+- **Web:** HTML, CSS
+- **Framework:** Flutter
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+*"Learning, building, and growing every day."*
